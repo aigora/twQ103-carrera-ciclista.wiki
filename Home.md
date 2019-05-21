@@ -399,7 +399,10 @@ void menu(Corredores *corredores)
  	return;
  }
  ```
- Y así se ve la salida por consola final.
+
+ **Y así se ve la salida por consola final.**
+
  ![SCREENSHOT APP](https://github.com/aigora/twQ103-carrera-ciclista/blob/master/PANTALLAZO%20APLICACION.png)
- El siguiente enlace os llevará al diagrama de flujo del trabajo, sirve de guía para seguir paso a paso la ejecución de la aplicación.
+
+ ****El siguiente enlace os llevará al diagrama de flujo del trabajo, sirve de guía para seguir paso a paso la ejecución de la aplicación.****
  [DIAGRAMA DE FLUJO](https://github.com/aigora/twQ103-carrera-ciclista/blob/master/DIAGRAMA%20DE%20FLUJO%20INFOR.pdf)
