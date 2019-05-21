@@ -10,52 +10,51 @@ AÑADIR COMENTARIO INTRODUCTORIO
 
 
 
-> Ahora desmenuzaremos el código explicando las acciones del programa.
-> * Funcion que permite acceder al programa a los usuarios adecuados:
-> ```
-> int existeUsuario(Tcontrasenna usuarioValido[], char username[], char password[])
-> {
-> 	int valido, i;
-> 	for (i = 0; i < 3; i++)
-> 		{
-> 			valido = strcmp (usuarioValido[i].usuario, username) ||
-> 									strcmp (usuarioValido[i].clave, password); 
-> 			if (valido == 0) break;
-> 		}
-> 	return valido;
-> }
+Ahora desmenuzaremos el código explicando las acciones del programa.
+* Funcion que permite acceder al programa a los usuarios adecuados:
+ ```
+ int existeUsuario(Tcontrasenna usuarioValido[], char username[], char password[])
+ {
+ 	int valido, i;
+ 	for (i = 0; i < 3; i++)
+ 		{
+ 			valido = strcmp (usuarioValido[i].usuario, username) ||
+ 									strcmp (usuarioValido[i].clave, password); 
+ 			if (valido == 0) break;
+ 		}
+ 	return valido;
+ }
 
-
-> void buscar(Corredores *corredores)
-> {
-> 	int dorsal;
-> 	int i;
-> 	printf("Ingrese el numero de dorsal\n");
-> 	scanf("%d", &dorsal);
-> 	for(i=0;i<=100;i++)
-> 	{
-> 		if(corredores[i].dorsal== dorsal)
-> 		{
-> 			print(corredores);
-> 			return;
-> 		}
-> 	}
-> 	printf("El corredor no ha sido encontrado o ha sido eliminado previamente\n\n");
-> }
-> ```
-> * Selecciona el tiempo en h, mins y s de cada corredor:
-> ```
-> void tiempos(Corredores *corredores)
-> {
-> 	int dorsal;
-> 	int i;
-> 	printf("Introduce el dorsal: ");
-> 	scanf("%d", &dorsal);
-> 	
-> 	for(i=0;i<=100;i++)
-> 	{
-> 		if(corredores[i].dorsal == dorsal)
-> >		{	
+ void buscar(Corredores *corredores)
+ {
+ 	int dorsal;
+ 	int i;
+ 	printf("Ingrese el numero de dorsal\n");
+ 	scanf("%d", &dorsal);
+ 	for(i=0;i<=100;i++)
+ 	{
+ 		if(corredores[i].dorsal== dorsal)
+ 		{
+ 			print(corredores);
+ 			return;
+ 		}
+ 	}
+ 	printf("El corredor no ha sido encontrado o ha sido eliminado previamente\n\n");
+ }
+ ```
+* Selecciona el tiempo en h, mins y s de cada corredor:
+ ```
+ void tiempos(Corredores *corredores)
+ {
+ 	int dorsal;
+ 	int i;
+ 	printf("Introduce el dorsal: ");
+ 	scanf("%d", &dorsal);
+ 	
+ 	for(i=0;i<=100;i++)
+ 	{
+ 		if(corredores[i].dorsal == dorsal)
+ 		{	
  			printf("Ingrese los tiempos(horas, minutos, segundos) \>n");
  			printf("Introduce horas\n ");
  			scanf("%d", &corredores[i].tiempo.horas);
@@ -83,7 +82,7 @@ AÑADIR COMENTARIO INTRODUCTORIO
  	}
  }
  ```
- * Elimina los datos de los corredores del registro:
+* Elimina los datos de los corredores del registro:
  ```
  void eliminar(Corredores *corredores)
  {
