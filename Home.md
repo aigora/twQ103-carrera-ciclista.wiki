@@ -1,12 +1,12 @@
 ###   **CARRERA CICLISTA**### 
 AÑADIR COMENTARIO INTRODUCTORIO
 
-> En el enlace puesto a continuación se encuentra del README, donde leereis el objetivo e integrantes.
+ En el enlace puesto a continuación se encuentra del README, donde leereis el objetivo e integrantes.
 
-> [README](https://github.com/aigora/twQ103-carrera-ciclista/blob/master/README.md)
+ [README](https://github.com/aigora/twQ103-carrera-ciclista/blob/master/README.md)
 
-> También hemos creado un logo para el programa, para hacerlo más llamativo.
-> ![LOGO CICLISTAS](https://github.com/aigora/twQ103-carrera-ciclista/blob/master/logo.png)
+ También hemos creado un logo para el programa, para hacerlo más llamativo.
+![LOGO CICLISTAS](https://github.com/aigora/twQ103-carrera-ciclista/blob/master/logo.png)
 ***
 
 
