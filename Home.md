@@ -7,7 +7,6 @@ AÑADIR COMENTARIO INTRODUCTORIO
 
  También hemos creado un logo para el programa, para hacerlo más llamativo.
 ![LOGO CICLISTAS](https://github.com/aigora/twQ103-carrera-ciclista/blob/master/logo.png)
-***
 
 
 
