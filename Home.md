@@ -1,4 +1,4 @@
-###   **CARRERA CICLISTA**### 
+######     **CARRERA CICLISTA**
 AÑADIR COMENTARIO INTRODUCTORIO
 
  En el enlace puesto a continuación se encuentra del README, donde leereis el objetivo e integrantes.
@@ -9,8 +9,184 @@ AÑADIR COMENTARIO INTRODUCTORIO
 ![LOGO CICLISTAS](https://github.com/aigora/twQ103-carrera-ciclista/blob/master/logo.png)
 
 
-
+### **PROGRAMA**
 Ahora desmenuzaremos el código explicando las acciones del programa.
+* Inicio del programa
+```#include<stdio.h>
+#include<string.h>
+#include <time.h> 
+
+typedef struct
+{
+	char usuario[25];
+	char clave[20];
+}Tcontrasenna;
+
+typedef struct 
+{
+	int horas;
+	int mins;
+	int segundos;
+}tiempo;
+
+typedef struct
+{
+	char nombre[20];
+	char apellido[20];
+	char dni[10];
+	char anfitrion[10];
+	int dorsal;
+	tiempo tiempo;
+}Corredores;
+
+
+
+void menu();
+int existeUsuario(Tcontrasenna usuarioValido[], char username[], char password[]);
+void print();
+void buscar();
+void tiempos();
+void eliminar();
+void clasificaciones();
+void ordenar();
+void imprimir_tiempos();
+void fin();
+
+
+int main() 
+{ 
+	double op=0;
+	clock_t start, end; 
+	start = clock(); 
+
+	//el programa pide identificacion de usario
+	Tcontrasenna autorizado [3], acceso;
+	int contador = 0, valido, i;
+	
+	strcpy (autorizado[0].usuario, "admin1"); 	strcpy (autorizado[0].clave, "1234"); //Tcontrasenna autorizado = {"admin", "1234"}, acceso;
+	strcpy (autorizado[1].usuario, "admin2"); 	strcpy (autorizado[1].clave, "2345"); //autorizado[1] = {"admin2", "2345"};
+	strcpy (autorizado[2].usuario, "admin3"); 	strcpy (autorizado[2].clave, "3456"); //autorizado[2] = {"admin3", "3456"};
+
+	do
+	{
+		if (contador == 3) return 666;
+		printf ("\nIndique su nombre de usuario y su contrase%ca:  ",164);
+		scanf ("%s %s", acceso.usuario, acceso.clave);
+		while (getchar() != '\n');
+
+		valido = existeUsuario(autorizado, acceso.usuario, acceso.clave);
+
+		for (i = 0; i < 3; i++)
+		{
+			valido = strcmp (autorizado[i].usuario, acceso.usuario) ||
+									strcmp (autorizado[i].clave, acceso.clave); 
+			if (valido == 0) break;
+		} 
+		contador++;
+	}	while (valido != 0);
+	
+	int a;
+	Corredores corredores[100];
+	for( i = 0 ; i < 100 ; i++)
+	{
+		corredores[i].nombre[0] = '\0';
+		corredores[i].apellido[0] = '\0';
+		corredores[i].dni[0] = '\0';
+		corredores[i].dorsal = -1;
+		corredores[i].tiempo.horas = 0;
+		corredores[i].tiempo.mins = 0;
+		corredores[i].tiempo.segundos = 0;
+	}
+	menu(corredores);
+	
+	end = clock(); 
+	op=(end - start)/ CLK_TCK;
+	printf("\n\nLa operacion se ha realizado en : %.2f segundos\n\n", op); 
+	system("pause");
+	return;
+}
+
+
+void menu(Corredores *corredores)
+{
+	int opcion;
+	int last_dorsal = 1;
+	printf("PROGRAMA DE GESTION DE LA VUELTA CICLISTA \n");
+
+	do
+	{
+		printf("\nELIJA UNA OPCION\n");
+		printf("1. REGISTRAR UN CORREDOR\n");
+		printf("2. REGISTRAR TIEMPOS\n"); 
+		printf("3. REALIZAR UNA BUSQUEDA POR DORSAL\n");             
+		printf("4. ELIMINAR CORREDOR POR DNI\n");
+		printf("5. CLASIFICACION\n");
+		printf("6. IMPRIMIR TIEMPOS EN FORMATO .txt \n");
+		printf("7. SALIR DEL PROGRAMA\n\n"); 
+		scanf ("%d", &opcion);
+
+		switch(opcion)
+		{
+			case 1:
+			{					
+				printf("Seleccion:1. REGISTRAR UN CORREDOR\n");
+				printf("Introduzca el nombre:\t\t");
+				scanf("%s", corredores[last_dorsal-1].nombre);
+				printf("Introduzca Primer Apellido:\t");
+				scanf("%s", corredores[last_dorsal-1].apellido);
+				printf("Introduzca su DNI:\t\t");
+				scanf("%s", corredores[last_dorsal-1].dni);
+				corredores[last_dorsal-1].dorsal = last_dorsal;
+				printf("Su dorsal es el:\t%d\n", corredores[last_dorsal-1].dorsal);
+				printf("\nCorredor registrado correctamente\n\n");
+				last_dorsal++;
+				break;
+			}
+			case 2:
+			{
+				printf("Seleccion:2. REGISTRAR TIEMPOS\n");
+				tiempos(corredores);
+				break;
+			}	
+			case 3:
+			{
+				printf("Seleccion:3. REALIZAR UNA BUSQUEDA POR DORSAL\n");
+				buscar(corredores); 
+				break;
+			}		    
+			case 4:
+			{
+				printf("Seleccion:4. ELIMINAR CORREDOR POR DNI\n");
+				eliminar(corredores);
+				break;
+			}
+			case 5:
+			{
+				printf("Seleccion:5. CLASIFICACION\n");
+				clasificaciones(corredores, last_dorsal);
+				break;
+			}
+			case 6:
+			{
+				printf("Seleccion:6. IMPRIMIR TIEMPOS EN FORMATO .txt \n");
+				imprimir_tiempos(corredores, last_dorsal);
+				break;
+			}
+			case 7:
+			{
+				printf("Seleccion:7. SALIR DEL PROGRAMA\n");
+				fin();
+				break;
+			} 
+			default:
+			{
+				printf("opcion incorrecta\n\n");
+			}
+			sleep(1);     //permite volver al menu esperando un breve espacio de tiempo
+		}
+	} while(opcion!=7);
+}
+```
 * Funcion que permite acceder al programa a los usuarios adecuados:
  ```
  int existeUsuario(Tcontrasenna usuarioValido[], char username[], char password[])
