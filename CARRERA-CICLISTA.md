@@ -1,5 +1,4 @@
-######     **CARRERA CICLISTA**
-AÑADIR COMENTARIO INTRODUCTORIO
+
 
  En el enlace puesto a continuación se encuentra del README, donde leereis el objetivo e integrantes.
 
@@ -404,5 +403,5 @@ void menu(Corredores *corredores)
 
  ![SCREENSHOT APP](https://github.com/aigora/twQ103-carrera-ciclista/blob/master/PANTALLAZO%20APLICACION.png)
 
- ****El siguiente enlace os llevará al diagrama de flujo del trabajo, sirve de guía para seguir paso a paso la ejecución de la aplicación.****
- [DIAGRAMA DE FLUJO](https://github.com/aigora/twQ103-carrera-ciclista/blob/master/DIAGRAMA%20DE%20FLUJO%20INFOR.pdf)
+ 
+
