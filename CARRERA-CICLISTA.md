@@ -81,7 +81,13 @@ el mismo nos devuelve los datos de la persona que ha realizado la entrada de dat
 de algun tipo de fallo o de falsificacion se podrian pedir responsabilidades gracias 
 a las contraseñas unicas para cada administrador.
 
- ```
+ Y así se ve la salida por consola final.
+
+ ![SCREENSHOT APP](https://github.com/aigora/twQ103-carrera-ciclista/blob/master/PANTALLAZO%20APLICACION.png)
+
+DIAGRAMA DE FLUJO.
+El diagrama de flujo permite seguir en orden el programa.
+![](https://github.com/aigora/twQ103-carrera-ciclista/blob/master/pantallazo%20df.PNG)
 
 
 
