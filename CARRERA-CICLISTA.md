@@ -10,35 +10,40 @@
 
 ### **PROGRAMA**
 Ahora explicaremos las funcionalidades del código segun las acciones del programa.
+```
 *Gestión de datos
 ```
-Desde los primeros apartados se gestiona la información de base de la aplicación como corredores, 
-tiempos, búsquedas y eliminaciones.
-Con una fuente de datos como el menú, el cual aparece cada vez que finalizamos una de sus tareas, 
-podemos conocer en cada momento lo que necesita el programa para funcionar, por ejemplo: nombre, 
-apellidos, dni o tiempos (horas, minutos y segundos) lo cual completa y da valores a la aplicación 
+Desde los primeros apartados se gestiona la información de base de la aplicación 
+como corredores, tiempos, búsquedas y eliminaciones.
+Con una fuente de datos como el menú, el cual aparece cada vez que finalizamos 
+una de sus tareas, podemos conocer en cada momento lo que necesita el programa 
+para funcionar, por ejemplo: nombre, apellidos, dni o 
+tiempos (horas, minutos y segundos) lo cual completa y da valores a la aplicación 
 y facilita el trabajo a los usuarios.
-Para facilitar esta necesidad, se pueden crear archivos .txt los cuales sirven en este caso 
-para almacenar toda la información de los corredores para que no sea necesaria recordarla.
-Con una buena definición de estos datos, es más fácil analizar los resultados de el proyecto.
+Para facilitar esta necesidad, se pueden crear archivos .txt los cuales 
+sirven en este caso para almacenar toda la información de los corredores 
+para que no sea necesaria recordarla. Con una buena definición de estos datos, 
+es más fácil analizar los resultados de el proyecto.
 ```
 *Imputaciones
 ```
-Con estas herramienta, el usuario puede insertar horas de trabajo, paises anfitriones 
-de la vuelta ciclista, los corredores clasificados por el programa, 
-y varios detalles que el usuario vea importantes.
+Con estas herramienta, el usuario puede insertar horas de trabajo, 
+paises anfitriones de la vuelta ciclista, los corredores clasificados 
+por el programa, y varios detalles que el usuario vea importantes.
 ```
 * Resolucion de tareas
 ``` 
-Permite dar de alta distintas resoluciones que pueden adoptar las tareas que integran las
-funciones. Ejemplo: tiempo mayor o menor, corredor eliminado, archivo creado correctamente…
+Permite dar de alta distintas resoluciones que pueden adoptar las tareas que 
+integran las funciones. Ejemplo: tiempo mayor o menor, corredor eliminado, 
+archivo creado correctamente…
 ```
 * Gestion de tipos de tareas
  ```
-La aplicación permite crear distintos tipos de tareas que permitirán clasificarlas. Como podrian ser
-la introduccion de nuevos corredores, la introduccion de sus tiempos por teclado o su eliminiacion, 
-es decir cada una de las funciones del menu, asi como las funciones qe no teniamos previstas 
-en un inicio pero finalmente han formado parte del proyecto.
+La aplicación permite crear distintos tipos de tareas que permitirán clasificarlas. 
+Como podrian ser la introduccion de nuevos corredores, la introduccion de 
+sus tiempos por teclado o su eliminiacion, es decir cada una de las funciones del menu, 
+asi como las funciones qe no teniamos previstas en un inicio pero finalmente 
+han formado parte del proyecto.
  
  ```
 * Manejo de corredores y horas en el programa
