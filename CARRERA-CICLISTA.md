@@ -83,7 +83,7 @@ a las contraseñas únicas para cada administrador.
 * Funciones incluidas y desarrollo del proyecto
 ```
 Al inicio del proyecto teníamos unas bases sobre las que pensábamos cimentar el programa, esta funciones eran las básicas como añadir corredores y sus tiempos y posteriormente clasificarlos, luego surgió la idea de poder eliminarlos y realizar búsquedas según que parámetros sobre los corredores de la vuelta, a continuación tuvimos a idea de, una clasificados poder almacenar estos datos sobre los corredores de alguna forma para que el usuario no tenga necesidad de apuntar los resultados o aprenderlos, así llego la idea de añadir un fichero donde se imprimiesen todos esos datos en orden e incluso si alguno de ellos había resultado eliminado, lo cual es muy útil a la hora de tener en cuenta los resultados generales. Finalmente se nos ocurrió que podríamos, ya que el programa requiere de un usuario que introduzca los resultados, que a su vez solo tenga acceso al programa este usuario, y así desarrollamos la idea de añadir una contraseña que identificase al usuario que ha realizado la introducción por teclado. Para concluir pensamos que podríamos añadir una forma que contabilizase el tiempo que tarda el programa desde que era iniciado por el usuario hasta que este o cerrara, de esa forma logramos introducir el tiempo como otro factor para el proyecto y así lo incorporamos de tal forma qe este lo imprime en pantalla cuando se pide el cese de la actividad, es una herramienta bastante útil que puede servir tanto al programador como al usuario a la hora de lograr un rendimiento mayor.
-```
+
 
 
 
