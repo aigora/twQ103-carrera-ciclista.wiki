@@ -82,6 +82,7 @@ de algun tipo de fallo o de falsificacion se podrian pedir responsabilidades gra
 a las contraseñas unicas para cada administrador.
 
 
+
 ** Y así se ve la salida por consola final.**
 
  ![SCREENSHOT APP](https://github.com/aigora/twQ103-carrera-ciclista/blob/master/PANTALLAZO%20APLICACION.png)
